@@ -2,6 +2,9 @@
 
 All notable changes to this project are documented here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.7.12] - 2026-12-06
+- Shorter `/handoff-terminal:bug` skill, same behaviour: SKILL.md went from 3,153 to about 2,000 characters. Purpose, Prerequisites, Limitations, Troubleshooting and Examples are merged into the steps. The yes-before-sending rule is unchanged.
+
 ## [0.7.11] - 2026-11-14
 - `handoff-done` masks secret-looking text in the note it sends back to the app, in code, before cutting it to 300 characters.
 - README: SkillEvaluator badge 13/13; the score badge is labelled as the bug skill's score.
